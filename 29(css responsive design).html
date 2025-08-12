@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsive design(size units)</title>
+    <!-- 1. Setting up the viewport 
+2. Use max-width/max-height
+3. Using CSS Media Queries
+ 4. Using rem/vh/vw units over pixels -->
+
+
+
+ <style>
+    html{
+        font-size: 25px;
+    }
+    .container{
+        width: 400px;
+        font-size: 10px;
+        
+        height: 100vh;
+        /* 100vh takes heiight of 100percent of page */
+        width: 100vw;
+        /* 100vw takes heiight of 100percent of page */
+        border: 2px solid red;
+    }
+    h2{
+        text-align: center;
+    }
+   #first {
+        font-size: 3em;
+        /* 10 em=10*size of parent(here h2) */
+        padding: 2em;
+        /* 3em=3*font size(parent) */
+
+        /* we use em so that if parent element is resized,then all the elements  should also be resized */
+    }
+    #second{
+        font-size: 3rem;
+        padding: 3rem ;
+        /* rem resizes itself in relation with html font siz                                                                                                                                            e */
+    }
+
+
+ </style>
+
+
+</head>
+<body>
+    <div class="container">
+        <h2 id="first">this is first heading</h2>
+        <h2 id="second">this is second heading</h2>
+        <h2 id="third">this is third  heading</h2>
+       
+       
+    </div>
+</body>
+</html>

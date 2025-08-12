@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid templates</title>
+
+<style>
+.container{
+    display: grid;
+    grid-gap: 1rem;
+    
+    grid-template-areas: 
+    "navbar navbar navbar navbar"
+    "section section section aside"
+    "footer footer footer footer"
+    /*grid template area is used to form a grid so the number  of columns and rows maus be same   */
+    ;
+    
+
+}
+/* .box{
+    background-color: yellowgreen;
+    border: 3px solid black;
+} */
+.item{
+    background-color: yellowgreen;
+    border: 3px solid black;
+    
+}
+
+#navbar{
+    height: 50px;
+    width: 1300px;
+    border: 1px solid beige;
+    grid-area: navbar;
+    /* any name can be given to grid area */
+    
+
+}
+#section{
+    grid-area: section;
+
+}
+#aside{
+    grid-area: aside;
+
+}
+#footer{
+    grid-area: footer;
+}
+
+
+
+
+</style>
+
+</head>
+<body>
+    <div class="container">
+       <div class="item" id="navbar">
+        Home &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;About&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Contact&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Us
+
+       </div>
+       <div class="item" id="section">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Odit deserunt omnis dolores natus eos, autem praesentium, eveniet labore quaerat id reprehenderit, soluta quia.
+     Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vel numquam at aliquid aliquam quasi illo est reprehenderit exercitationem hic voluptatem ea excepturi sed facilis neque doloremque consequatur, iusto culpa placeat! Deleniti, expedita mollitia praesentium, tempora cum ducimus minus facilis quos quidem quaerat molestiae? Dolor velit nisi illo culpa praesentium perspiciatis aspernatur totam iusto assumenda porro pariatur ex, labore animi, cum saepe magni ipsum dolorum. Perspiciatis, error! Vitae officiis facilis itaque exercitationem quas dolorum consequatur! Delectus ad eligendi ab cum labore repellat numquam deserunt cupiditate maxime ullam, excepturi voluptates voluptatibus fuga quos, sunt amet quod, et quaerat. Tempora, eaque. Eveniet, velit facilis pariatur at sapiente nesciunt laborum quod distinctio, dolore corporis consequuntur quidem quia, soluta quae quis vero! Tempora delectus dignissimos debitis autem odit nesciunt animi nobis quis, ex numquam eum adipisci fuga earum nemo vitae unde veritatis totam harum libero quo architecto! Voluptates mollitia veniam minus eveniet officiis fugiat, quibusdam ea accusamus laborum repudiandae vero odit sed, tempore similique expedita amet aperiam! Eum sapiente laborum debitis illum officia asperiores est veritatis modi illo iste neque, ullam aliquid libero quia, culpa natus at consectetur dolorem nostrum? Possimus maxime quisquam optio nihil vel autem accusantium amet atque cupiditate soluta, aperiam assumenda asperiores eius hic consequatur rem doloremque quod fugiat ratione distinctio est ducimus? Dolore libero unde harum illo deserunt mollitia! Rerum quis quasi id quae vitae assumenda, aliquid asperiores ipsa et cumque eveniet dignissimos delectus excepturi quisquam accusamus nihil unde error voluptatem consectetur ut. Vitae ex sint libero ipsam reprehenderit, odio facilis culpa deleniti maxime? Et officiis dicta fugit magnam eos laboriosam impedit aliquam aperiam corrupti. Nesciunt laborum et nihil deserunt cupiditate totam dolor itaque. Possimus rerum maxime, soluta eveniet accusamus aut? Fugiat minus non aliquid eaque quibusdam consequatur minima expedita facilis vero iste voluptatem voluptas quis unde similique vitae ab, explicabo ut a perferendis ipsam ratione cumque sapiente itaque deleniti. Temporibus veritatis ab corporis tenetur deserunt quis id consectetur magni dicta laudantium beatae porro reprehenderit obcaecati veniam, doloremque qui voluptate minus alias quaerat dolor rem. Dolore, nihil rerum quis porro ut vel. Sint, laborum tempora ullam aliquam earum molestias magnam voluptas culpa aliquid dolorem, officia impedit, mollitia provident quos corporis esse exercitationem! Sit dolores, autem fugit laboriosam quos eveniet, ducimus vero suscipit harum error esse, adipisci ullam maiores nostrum cum maxime rem voluptates nisi sunt atque ipsam commodi exercitationem consectetur? Ipsa minima maxime quas magni fuga blanditiis. Corporis architecto totam aspernatur?
+       </div>
+       <div class="item" id="aside">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse aliquam quis sapiente?
+   Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eligendi laudantium voluptatibus quos error aspernatur ipsa itaque dolorem id mollitia adipisci quasi, velit unde odit vel debitis esse soluta impedit expedita nihil deleniti! Consequatur ratione inventore alias vitae eum praesentium numquam at quos magni corporis. Tempora, amet corrupti sapiente assumenda qui soluta cupiditate blanditiis magni rem voluptatibus sed reiciendis enim, repellendus atque fugiat, placeat eveniet recusandae! Inventore ullam eveniet officiis rerum sunt soluta veniam qui ex repellendus accusamus fugiat fugit, cupiditate ut, commodi consectetur! Aperiam atque dolores quo repellendus magni repellat non nemo numquam assumenda, adipisci vel animi consequuntur quod dicta similique eaque dolor. Animi corporis aliquid rerum labore minus esse corrupti sapiente quos non sed voluptate excepturi dicta, ducimus est nihil expedita ipsa perferendis asperiores! Veritatis, facere vel, architecto repellat esse consequuntur ea ipsa culpa itaque ratione illum reiciendis adipisci quod deserunt omnis officiis obcaecati nostrum sit voluptas voluptatum facilis id harum voluptatibus provident. Porro modi perspiciatis id reiciendis, repellat delectus? Natus cumque sit repellendus qui, sunt architecto id reprehenderit deserunt accusantium iure recusandae dolore culpa quaerat modi. Placeat eveniet fugiat nihil rerum aut perspiciatis dolores fugit adipisci nam, debitis, esse, facilis deserunt cupiditate iure similique consequatur reiciendis doloremque recusandae.
+       </div>
+       <div class="item" id="footer">
+        Lorem ipsum dolor sit amet.
+       </div>
+   <!-- <div class="box">item1</div>
+   <div class="box">item2</div>
+   <div class="box">item3</div>
+   <div class="box">item4</div>
+   <div class="box">item5</div>
+   <div class="box">item6</div>
+   <div class="box">item7</div>
+   <div class="box">item8</div>
+   <div class="box">item9</div>
+   <div class="box">item10</div>
+   <div class="box">item11</div>
+   <div class="box">item12</div>
+   <div class="box">item13</div>
+   <div class="box">item14</div> -->
+
+    </div>
+    
+</body>
+</html>

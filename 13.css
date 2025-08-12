@@ -1,0 +1,16 @@
+/* CSS gives style to raw HTML 
+CSS stands for Cascading Style Sheets
++ CSS is used to give style to our web pages
+CSS is used to make websites responsive(ie changes acc to user's device
+HTML is used to structure a website
+ CSS takes responsibility of design */
+ /* syntax of css 
+ p{color:blue;}
+    p= where*/
+
+
+    /* THREE WAYS TO ADD CSS TO THE MARKUP(ie to html code)
+
+1) Inline CSS: CSS is added to the elements directly using style attribute   <p style="  ">   </p>
+2) Internal CSS: CSS is kept inside the head tags in <style> tags
+3) External CSS: CSS is kept separately inside a .css style sheet */

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- below is external css,instead of writing the code here,we write the code in some other file,and just ink it heres  -->
+    
+    <link rel="stylesheet" href="2.css">
+
+    <!-- below inside style tag,internal css is decleared -->
+    
+    <style>
+        p{
+         color: rgb(166, 252, 17);
+         background-color: rgb(168, 124, 30);
+         
+        }
+    </style>
+</head>
+<body>
+    <h3>this is external css </h3>
+    <h3 style="color: blueviolet;">this is example of changing the precedence order with use of important; </h3>
+    <p style="color: brown;background-color: aquamarine;"> INLINE CSS EXAMPLELorem ipsum dolor sit amet consectetur adipisicing elit. Ea tempora obcaecati nam perspiciatis mollitia consequatur quo velit saepe illum alias!</p>
+     <p>here there is no inline css so the internal css will work> </p>
+</body>
+</html>
+<!-- understand the precedence 1)external css <<2)internal css <<3)inline css -->
+<!-- if we want to change the order of precendence  in some case,just write !important; in front of internal of inline tag  -->

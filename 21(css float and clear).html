@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>allignment</title>
+    <style>
+        *{
+        font-family: cursive;
+       box-sizing: border-box;  /* try removing the comments in box sizing*/
+         text-align: center; /*alligns the text in center*/
+       }
+        .container{
+
+            width: 900px;
+            border: 3px solid purple;
+            margin: auto; /* margin auto will center the elements of page,ie it data will be at center not at left side*/
+
+        }
+        .item{
+          border: 3px solid gray;
+          margin: 12px 3px ;
+          padding: 10px 2px;
+          background-color: rgb(243, 208, 208);
+        }
+        #fruits{
+            float: left; /*go and view results  note it is must to specify width when using float*/
+            width: 50%;
+        }
+        #computer{
+          /*clear: both;
+          /* to prevent overlapping try removing comment for seeing the difference */
+
+        }
+        #stationary{
+
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>welcome to my store</h1>
+    <div id="fruits" class="item">
+      <h3> fruits</h3>
+        <p id="fruitspara" class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere, quidem quam. Doloribus. </p>
+
+    </div>
+
+    <div id="computer" class="item">
+        <h3> computer</h3>
+          <p id="computer" class="para"> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Libero, ad!</p>
+  
+      </div>
+    
+      <div id="stationary" class="item">
+        <h3> stationery</h3>
+          <p id="stationary" class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, consequuntur? </p>
+  
+      </div>
+        
+    </div>
+</body>
+</html>

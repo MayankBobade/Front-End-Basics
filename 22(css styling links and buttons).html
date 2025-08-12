@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo selectors and more designing</title>
+      <style>
+      .container{
+        border: 3px solid rebeccapurple;
+        background-color: rgb(228, 247, 199);
+        padding: 34px;
+        margin: auto;
+        width: 500px;
+        color: rgb(220, 160, 87);
+      }  
+      a{
+        /* a is text decoration property */
+        text-decoration: none;
+        /* above will remove the line below read more*(it will only act if comment thre color in .btn)note  it will chane colour of only read more button  */
+        color: rgb(235, 16, 166);
+        
+      }
+      a:hover{
+
+        color: rgb(42, 211, 138);
+        /* when i will move pointer to read  more it will change colour of reqad more */
+        background-color: rgb(194, 115, 19);  
+    }
+    a:visited{
+       /* background-color: yellow;
+        /* will change the colour of button once the link is visited */
+        /*comment out to check*/ 
+        /* because the site is already visited we will comment it out as it will affect the working of hover function*/  
+    }
+    a:active{
+        /* will vchange color only for time it is clicked on */
+        background-color: blueviolet;
+    }
+    .b:visited{
+        background-color: yellowgreen;
+    }
+    .b:active{
+        background-color: blueviolet;
+    }
+      .btn{
+        background-color: rgb(82, 238, 186);
+        padding: 5px;
+        border: none;
+        cursor:pointer;
+        /* i can use colour to change colour of both the read more and contact us  */
+        color: rgb(172, 169, 242);
+        /* cursor pointer for that hand ike cursor on batton and link */
+       
+    }
+
+    </style>
+</head>
+<body>
+    <div class="container" id="cont1">
+        <h3>this is my heading</h3>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam totam obcaecati harum numquam ullam. Adipisci voluptate asperiores quidem eveniet a!</p>
+        <a href="https://facebook.com"class="btn">read more</a> 
+        <!-- herf is a link so read more is a link which will lead us somewhere -->
+        <button class="btn">contact us</button>
+    </div>
+</body>
+</html>

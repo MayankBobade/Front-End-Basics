@@ -1,0 +1,54 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>attributr and n th child pseudo selectors</title>
+    <style>
+   
+input{
+    display: block;
+
+}
+.container{
+    display: grid;
+    margin: auto;
+
+    margin:32px 34px;
+}   
+input[type="text"]{
+    background-color: greenyellow;
+}
+
+li:nth-child(3){
+color: aquamarine;
+
+}
+li:nth-child(2n+0){
+    color:yellowgreen;
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+          <form action="" class="form-control">
+               <input type="text" placeholder="enter your name">
+               <input type="password" placeholder="enter your password">
+               <input submit="submit" placeholder="submit">
+               
+               <button type="submit">submit</button>
+
+          </form>
+        <ul>
+            <li class="item" id="item1">item1</li>
+            <li class="item" id="item2">item2</li>
+            <li class="item" id="item3">item3</li>
+            <li class="item" id="item4">item4</li>
+            <li class="item" id="item5">item5</li>
+        </ul>
+    </div>
+    
+</body>
+</html>

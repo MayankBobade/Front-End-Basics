@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css variables/coustom properties</title>
+    <style>
+        :root{
+            --box-color:rgb(193, 193, 240);
+            --primary-color:rgb(220, 172, 180);
+        }
+.box{
+   
+    height: 200px;
+    width: 200px;
+    background-color: var(--box-color);
+    border: 2px solid red;
+    margin: 2px 9px;
+    box-shadow:3px  3px var(--primary-color) ;
+}
+.container{
+    display: flex;
+    align-items:center;
+    justify-content: center;
+}
+
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">glkdn</div>
+        <div class="box">golkdz</div>
+        <div class="box">ehgnodv</div>
+    </div>
+</body>
+</html>
